@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇78_蘑菇78社区_蘑菇78菌菇文化</title>
+<meta name="description" content="蘑菇78是聚焦菌菇种植、山野寻菇与菌菇料理的原创社区品牌，分享蘑菇78认证食谱、当季采菇指南与菌菇科普，让每一次寻味都有据可循。">
+<meta name="keywords" content="蘑菇78,菌菇,菌菇种植,寻菇,菌菇料理">
+<meta property="og:title" content="蘑菇78_蘑菇78社区_蘑菇78菌菇文化">
+<meta property="og:description" content="蘑菇78是聚焦菌菇种植、山野寻菇与菌菇料理的原创社区品牌，分享蘑菇78认证食谱、当季采菇指南与菌菇科普。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b4f;
+  --brand-deep:#1d4433;
+  --brand-soft:#e6f2ea;
+  --accent:#c97b3a;
+  --accent-soft:#fbeee1;
+  --ink:#1b2620;
+  --ink-2:#4a5b52;
+  --ink-3:#7b8a82;
+  --line:#dbe5de;
+  --surface:#ffffff;
+  --surface-2:#f4f8f5;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,68,51,.10);
+  --shadow-hover:0 16px 40px rgba(29,68,51,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:clamp(15px,.72rem + .35vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Top bar ---------- */
+.topbar{
+  background:var(--brand-deep);color:#e9f3ec;font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;min-height:4.2rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.32rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:2.15rem;height:2.15rem;flex:0 0 auto;
+  border-radius:50% 50% 46% 46%/62% 62% 38% 38%;
+  background:radial-gradient(circle at 32% 28%,#69a583,var(--brand) 60%,var(--brand-deep));
+  box-shadow:inset 0 -6px 10px rgba(0,0,0,.18);
+  position:relative;
+}
+.logo-mark::after{
+  content:"";position:absolute;left:50%;bottom:-.34rem;transform:translateX(-50%);
+  width:.42rem;height:.5rem;border-radius:0 0 .3rem .3rem;background:#dfe9e2;
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.55rem .9rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.55rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;font-weight:600;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;background:none;color:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);box-shadow:var(--shadow);transform:translateY(-2px);outline:none}
+.btn-ghost{border-color:var(--line);color:var(--ink-2);background:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-deep);outline:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:2.7rem;height:2.6rem;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:19px;height:2px;background:var(--brand-deep);position:relative;transition:.25s}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:19px;height:2px;background:var(--brand-deep);transition:.25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#eef6f0 0%,#f7fbf8 42%,#fdf4ea 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:auto -12% -55% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at center,rgba(47,107,79,.16),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;left:-10%;top:-30%;width:42vw;height:42vw;
+  background:radial-gradient(circle at center,rgba(201,123,58,.13),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-inner{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;
+  align-items:center;padding:4.4rem 0 4.8rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .95rem;font-size:.8rem;font-weight:600;color:var(--brand);
+  letter-spacing:.08em;box-shadow:0 4px 14px rgba(47,107,79,.08);
+}
+.hero h1{
+  font-size:clamp(2rem,1.2rem + 2.6vw,3.15rem);
+  margin:1.1rem 0 1rem;color:var(--brand-deep);
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:var(--ink-2);font-size:1.03rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--ink-3)}
+.hero-media{
+  position:relative;border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow-hover);aspect-ratio:4/3.2;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-card{
+  position:absolute;left:-.6rem;bottom:1.2rem;
+  background:rgba(255,255,255,.95);backdrop-filter:blur(8px);
+  border-radius:14px;padding:.75rem 1rem;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:.7rem;max-width:16rem;
+}
+.hero-card .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.hero-card small{display:block;color:var(--ink-3);font-size:.74rem}
+.hero-card strong{font-size:.92rem;color:var(--brand-deep)}
+
+/* ---------- Section base ---------- */
+section{padding:4.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2.4rem}
+.section-head .eyebrow{margin-bottom:.9rem}
+.section-head h2{font-size:clamp(1.5rem,1rem + 1.4vw,2.1rem);color:var(--brand-deep)}
+.section-head p{color:var(--ink-2);margin-top:.8rem}
+.bg-soft{background:var(--surface-2)}
+
+/* ---------- Feature cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .3s,box-shadow .3s,border-color .3s;
+  position:relative;overflow:hidden;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c3dccb}
+.card .icon{
+  width:3rem;height:3rem;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.3rem;margin-bottom:1rem;
+  transition:background .3s,color .3s;
+}
+.card:hover .icon{background:var(--brand);color:#fff}
+.card h3{font-size:1.12rem;margin-bottom:.55rem;color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ---------- Filter / search ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin-bottom:1.8rem;box-shadow:0 4px 16px rgba(29,68,51,.05);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  font-family:inherit;transition:.22s;
+}
+.tag:hover,.tag:focus-visible{border-color:var(--brand);color:var(--brand-deep);outline:none}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;min-width:min(260px,100%);flex:1 1 220px;max-width:320px}
+.search-box input{
+  width:100%;padding:.6rem 1rem .6rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);font-family:inherit;font-size:.9rem;color:var(--ink);
+  background:#fff;transition:.22s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,79,.12)}
+.search-box .mag{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.95rem}
+.empty-state{
+  display:none;text-align:center;padding:2.6rem 1rem;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-state.show{display:block}
+
+/* ---------- Story cards ---------- */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.story{
+  display:grid;grid-template-columns:130px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;transition:transform .3s,box-shadow .3s;
+}
+.story:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.story .thumb{border-radius:12px;overflow:hidden;aspect-ratio:1/1}
+.story .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.story:hover .thumb img{transform:scale(1.07)}
+.story-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:var(--ink-3);margin-bottom:.4rem}
+.story-meta .pill{background:var(--accent-soft);color:#9a5a22;border-radius:999px;padding:.1rem .6rem}
+.story h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:.35rem}
+.story p{font-size:.9rem;color:var(--ink-2);margin:0 0 .7rem}
+.story-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.8rem;color:var(--ink-3);
+  background:var(--surface-2);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .75rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.act:hover,.act:focus-visible{border-color:var(--brand);color:var(--brand-deep);outline:none}
+.act.liked{background:var(--brand-soft);border-color:#b7d6c3;color:var(--brand-deep);font-weight:600}
+.act.saved{background:var(--accent-soft);border-color:#ecc7a4;color:#9a5a22;font-weight:600}
+.act.reported{background:#fdeaea;border-color:#f2c4c4;color:#a33a3a}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.85rem;max-width:56rem}
+.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq.open{border-color:#b7d6c3;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.1rem 1.3rem;font-family:inherit;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover,.faq-q:focus-visible{background:var(--brand-soft);outline:none}
+.faq-q .chev{flex:0 0 auto;transition:transform .28s;color:var(--brand)}
+.faq.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3rem 1.2rem;margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- Timeline ---------- */
+.timeline{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;position:relative;transition:transform .3s,box-shadow .3s;
+}
+.tl-item:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.tl-item .season{font-size:.78rem;letter-spacing:.1em;color:var(--accent);font-weight:700}
+.tl-item h3{font-size:1.02rem;margin:.4rem 0 .5rem;color:var(--brand-deep)}
+.tl-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+.tl-item::before{
+  content:"";position:absolute;left:1.3rem;top:-1rem;width:2px;height:1rem;background:var(--line);
+}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 62%,#3c8061);
+  color:#eaf4ee;border-radius:24px;padding:clamp(2rem,1rem + 4vw,3.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;right:-8%;bottom:-45%;width:32vw;height:32vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 65%);
+}
+.cta h2{font-size:clamp(1.4rem,1rem + 1.3vw,2rem);color:#fff;margin-bottom:.7rem}
+.cta p{color:#d5e8dc;margin:0;max-width:34rem}
+.cta-actions{display:flex;flex-direction:column;gap:.75rem;position:relative;z-index:1}
+.cta .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus-visible{background:#fff;color:var(--brand-deep)}
+.cta .btn-light{background:#fff;color:var(--brand-deep)}
+.cta .btn-light:hover,.cta .btn-light:focus-visible{background:#e6f2ea;transform:translateY(-2px)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#152b21;color:#b8cbbf;padding:3.4rem 0 1.8rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer .logo{color:#eaf4ee;margin-bottom:.9rem}
+.site-footer h4{color:#eaf4ee;font-size:.95rem;margin-bottom:.9rem}
+.site-footer p{font-size:.88rem;color:#9db3a5;max-width:22rem}
+.site-footer li{margin-bottom:.5rem;font-size:.88rem}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline;outline:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#86a092;
+}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover,.to-top:focus-visible{background:var(--brand-deep);transform:translateY(-3px);outline:none}
+
+/* ---------- Dialog ---------- */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,38,29,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.8rem;max-width:30rem;width:100%;
+  box-shadow:var(--shadow-hover);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal p{color:var(--ink-2);font-size:.92rem}
+.modal input,.modal textarea{
+  width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.92rem;margin-bottom:.9rem;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,79,.12)}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2.2rem;padding:3rem 0 3.4rem}
+  .hero-media{aspect-ratio:16/10}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    padding:0 1.2rem;
+  }
+  .nav.open{max-height:26rem;padding:.6rem 1.2rem 1.1rem}
+  .nav a{padding:.8rem .9rem;border-radius:10px}
+  .header-actions .btn-ghost{display:none}
+  .story-grid{grid-template-columns:1fr}
+  .story{grid-template-columns:96px 1fr}
+  .grid-3{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  .hero-stats{gap:1.4rem}
+  .filter-bar{padding:.9rem 1rem}
+  .search-box{max-width:100%}
+}
+@media (max-width:480px){
+  .timeline{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .story .thumb{aspect-ratio:16/9}
+  .topbar .container{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>蘑菇78 · 原创菌菇生活方式社区</span>
+    <span>本季山野通稿：2026年冬季菌讯已更新</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="蘑菇78 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      蘑菇78
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about" class="active">关于蘑菇78</a>
+      <a href="#guide">寻菇指南</a>
+      <a href="#stories">菌菇故事</a>
+      <a href="#season">四季菌历</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="#stories">进入社区</a>
+      <button class="btn btn-primary" id="joinBtn" type="button">加入蘑菇78</button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="展开菜单">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">蘑菇78 · 菌菇原创内容</span>
+        <h1>在<em>蘑菇78</em>，把一朵菌子的四季讲清楚</h1>
+        <p class="hero-lead">
+          蘑菇78 是一个以菌菇为核心的原创社区：我们记录山野寻菇的路线与时节，整理家庭菌菇种植的实操笔记，
+          也把菌菇料理的做法拆解到锅气与火候。这里不追逐猎奇，只关心一件事——让每一朵蘑菇被理解、被珍惜、被好好吃下。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看寻菇指南</a>
+          <a class="btn btn-ghost" href="#stories">阅读菌菇故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>78</b><span>条原创菌菇笔记</span></div>
+          <div><b>4</b><span>季菌讯持续更新</span></div>
+          <div><b>26</b><span>位常驻菌友</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=1200&q=80" alt="林地落叶层间生长的一簇野生菌菇，蘑菇78寻菇笔记现场照片" width="1200" height="900" loading="eager">
+        <div class="hero-card">
+          <span class="dot" aria-hidden="true"></span>
+          <div>
+            <strong>冬季菌讯已上线</strong>
+            <small>冷凉气候下的采菇节奏</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">我们是谁</span>
+        <h2>蘑菇78 的三件事：寻、育、食</h2>
+        <p>
+          从一条山间小径，到一只菌包，再到一口热汤，蘑菇78 把菌菇拆成三条可执行的线索。
+          所有内容都由常驻菌友实地走访、反复试做后写成，标清时节、气候与地点条件，
+          方便后来者按图索骥。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⛰</div>
+          <h3>山野寻菇</h3>
+          <p>
+            记录不同林相下的菌类分布：阔叶林的落叶层、针叶林的阴湿坡面、溪谷边的苔藓地带。
+            蘑菇78 的寻菇笔记会注明海拔、湿度与当日气温，让判断有据可依，而不是凭运气。
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🌱</div>
+          <h3>家庭种植</h3>
+          <p>
+            从菌包开袋、控温到采收节奏，蘑菇78 整理了一整套阳台菌菇的种植笔记。
+            重点是让新手少踩坑：湿度怎么测、通风怎么做、什么时候该停水，都写在一页纸上。
+          </p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🍲</div>
+          <h3>菌菇料理</h3>
+          <p>
+            菌菇的香气来自火候与水分控制。蘑菇78 的食谱强调先后顺序：先煸出水分，再补油脂，
+            最后才调味。每一道都附上失败记录，帮你避开常见的口感问题。
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE / FILTER -->
+  <section id="guide" class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">寻菇指南</span>
+        <h2>按主题筛选蘑菇78 的实地笔记</h2>
+        <p>
+          下方是蘑菇78 近期整理的寻菇与菌菇笔记，可按主题标签筛选，也可直接搜索关键词。
+          每条笔记都保留了原始采集环境描述，便于比对。
+        </p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="tags" role="tablist" aria-label="主题筛选">
+          <button class="tag active" type="button" data-tag="all" role="tab" aria-selected="true">全部</button>
+          <button class="tag" type="button" data-tag="寻菇" role="tab" aria-selected="false">寻菇</button>
+          <button class="tag" type="button" data-tag="种植" role="tab" aria-selected="false">种植</button>
+          <button class="tag" type="button" data-tag="料理" role="tab" aria-selected="false">料理</button>
+          <button class="tag" type="button" data-tag="科普" role="tab" aria-selected="false">科普</button>
+        </div>
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">🔍</span>
+          <label class="sr-only" for="guideSearch">搜索蘑菇78笔记</label>
+          <input id="guideSearch" type="search" placeholder="搜索：湿度、菌包、火候…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid-3" id="guideList">
+        <article class="card" data-tag="寻菇">
+          <div class="icon" aria-hidden="true">🌲</div>
+          <h3>落叶层里的耐心</h3>
+          <p>初冬的阔叶林，湿度在清晨达到峰值。蘑菇78 建议先观察树冠覆盖度，再决定行进方向，避免在干燥坡面空走。</p>
+        </article>
+        <article class="card" data-tag="种植">
+          <div class="icon" aria-hidden="true">💧</div>
+          <h3>湿度不是越高越好</h3>
+          <p>阳台菌包室内湿度维持在八成左右即可。蘑菇78 的经验是：宁可短时偏干，也不要长时间积水，否则菌丝先坏。</p>
+        </article>
+        <article class="card" data-tag="料理">
+          <div class="icon" aria-hidden="true">🔥</div>
+          <h3>先煸再炒的顺序</h3>
+          <p>菌菇含水量高，直接下锅会出汤。蘑菇78 的做法是干煸至边缘微焦，再补油，香气才会立得住。</p>
+        </article>
+        <article class="card" data-tag="科普">
+          <div class="icon" aria-hidden="true">🔎</div>
+          <h3>认识菌褶与菌环</h3>
+          <p>识别野生菌，先看菌褶排列，再看菌环与菌柄的连接方式。蘑菇78 强调：不确定的个体一律不采、不食。</p>
+        </article>
+        <article class="card" data-tag="寻菇">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>溪谷边的潮湿小径</h3>
+          <p>溪谷背阴处常年湿润，是观察苔藓与林地菌的好位置。蘑菇78 提醒带上离线地图与手套，注意河岸松软地段。</p>
+        </article>
+        <article class="card" data-tag="种植">
+          <div class="icon" aria-hidden="true">🌡</div>
+          <h3>温差催出菇</h3>
+          <p>部分菌类需要昼夜温差刺激出菇。蘑菇78 记录了一套简易做法：夜间通风降温，日间保温，连续三天观察原基。</p>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">没有匹配的笔记，换个关键词试试，或点击“全部”查看蘑菇78 的完整列表。</p>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">菌菇故事</span>
+        <h2>蘑菇78 群友的真实记录</h2>
+        <p>
+          以下内容来自蘑菇78 社区成员的投稿与整理，包含寻菇经历、种植心得与灶台笔记。
+          你可以点赞、收藏，或把链接分享给同样喜欢菌菇的朋友。
+        </p>
+      </div>
+
+      <div class="story-grid" id="storyGrid">
+
+        <article class="story">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=600&q=80" alt="清晨林间地面上成片生长的褐色菌菇，蘑菇78寻菇故事配图" width="600" height="600" loading="lazy">
+          </div>
+          <div>
+            <div class="story-meta"><span class="pill">寻菇</span><span>2026年12月</span><span>· 4 分钟</span></div>
+            <h3>雾散之前的半小时</h3>
+            <p>那天林子里起雾，能见度不到十米。我们沿着旧栈道走到第三处倒木，苔藓还是湿的，脚下的腐叶发软。雾散之前光线最柔，也是观察林地菌最清楚的时候。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80" alt="木板上摆放的新鲜菌菇准备下锅，蘑菇78料理故事配图" width="600" height="600" loading="lazy">
+          </div>
+          <div>
+            <div class="story-meta"><span class="pill">料理</span><span>2026年12月</span><span>· 3 分钟</span></div>
+            <h3>一口汤里的火候账</h3>
+            <p>同样的菌菇，火大一分就柴，火小一分就水。蘑菇78 的灶台笔记里写着：先大火逼水，转中小火出香，最后才加盐，汤面才清亮。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?auto=format&fit=crop&w=600&q=80" alt="窗边盆栽绿植与培养皿，蘑菇78家庭种植故事配图" width="600" height="600" loading="lazy">
+          </div>
+          <div>
+            <div class="story-meta"><span class="pill">种植</span><span>2026年11月</span><span>· 5 分钟</span></div>
+            <h3>阳台上的第十七天</h3>
+            <p>菌包搬到阳台的第十七天，袋口终于冒出一小圈原基。蘑菇78 的记录表提醒我们：湿度稳、通风勤、别急着喷水，出菇就有指望。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">151</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=600&q=80" alt="木质桌面上分类摊开的菌菇标本，蘑菇78科普故事配图" width="600" height="600" loading="lazy">
+          </div>
+          <div>
+            <div class="story-meta"><span class="pill">科普</span><span>2026年11月</span><span>· 4 分钟</span></div>
+            <h3>不采不食的四条底线</h3>
+            <p>蘑菇78 反复强调：不确认品种不采、不闻气味不采、不脱离团队不采、不带回家再辨认。四条底线守住，山野才安全。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" aria-pressed="false">👍 <span class="count">203</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SEASON -->
+  <section id="season" class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">四季菌历</span>
+        <h2>蘑菇78 的年度菌讯节奏</h2>
+        <p>不同季节对应不同的寻菇重点与种植条件。蘑菇78 把全年拆成四段，方便提前安排行程与准备工具。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="season">SPRING</span>
+          <h3>春 · 湿土初醒</h3>
+          <p>回暖多雨，林下湿度稳定。适合做菌包的春季启封与第一次通风记录，踏青寻菇需避开化雪泥泞路段。</p>
+        </div>
+        <div class="tl-item">
+          <span class="season">SUMMER</span>
+          <h3>夏 · 雨水最盛</h3>
+          <p>高温高湿是菌类活跃期，也是虫害高发期。蘑菇78 建议增加通风次数，采回的菌菇要尽快低温处理。</p>
+        </div>
+        <div class="tl-item">
+          <span class="season">AUTUMN</span>
+          <h3>秋 · 香气最浓</h3>
+          <p>昼夜温差拉开，菌菇风味物质积累充分。这是蘑菇78 最推荐的料理与采集季，也最容易遇到成片林下菌。</p>
+        </div>
+        <div class="tl-item">
+          <span class="season">WINTER</span>
+          <h3>冬 · 慢养与记录</h3>
+          <p>林地分泌减少，适合复盘与年度整理。蘑菇78 在冬季更新种植笔记与来年路线计划，把经验沉淀下来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于蘑菇78 的疑问</h2>
+        <p>以下是社区里被问得最多的几个问题，点击即可展开查看回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">
+            蘑菇78 的内容是否需要付费？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>蘑菇78 的寻菇指南与基础科普全部免费开放。只有线下同行活动与成套种植笔记会收取少量成本费用，用于场地与材料，明细会在报名页写明。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">
+            新手第一次参与寻菇要注意什么？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>蘑菇78 建议跟随有经验的领队，携带手套、夹子与透气袋，穿高帮鞋。全程遵守“不确定不采”，拍照留存再请教，比带走样本更安全。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">
+            家庭菌包种植失败最常见的原因是什么？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>多数失败来自湿度过高与通风不足。蘑菇78 的检查顺序是：先看菌丝颜色，再测袋内湿度，最后看摆放位置是否不流通。发现问题先停水，再谈补救。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何向蘑菇78 投稿？
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><p>点击页面上方的“加入蘑菇78”，填写主题与联系方式即可。被采纳的稿件会由编辑补充图片说明与安全提示，并在发布后署上原作者的常驻菌友昵称。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>和蘑菇78 一起，把菌菇的季节记下来</h2>
+          <p>
+            无论你是刚认得第一朵林下菌，还是已经把阳台菌包养到第二茬，
+            蘑菇78 都欢迎你把观察写下来。真实的细节，是社区最需要的养分。
+          </p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="submitBtn" type="button">我要投稿</button>
+          <a class="btn btn-ghost" href="#guide">先看看寻菇指南</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo"><span class="logo-mark" aria-hidden="true"></span>蘑菇78</div>
+        <p>蘑菇78 是原创菌菇生活方式社区，记录山野寻菇、家庭种植与菌菇料理，让每一份观察都有据可循。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#guide">寻菇指南</a></li>
+          <li><a href="#stories">菌菇故事</a></li>
+          <li><a href="#season">四季菌历</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区规则</h4>
+        <ul>
+          <li><a href="#about">关于蘑菇78</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#stories">安全提示</a></li>
+          <li><a href="#guide">笔记规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@mogu78.example</li>
+          <li>线下活动：每季一期</li>
+          <li>更新周期：每月首周</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蘑菇78 · 原创菌菇内容社区</span>
+      <span>山野有风险，采食需谨慎，蘑菇78 不提供任何食用推荐。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">加入蘑菇78</h3>
+    <p id="modalDesc">留下你的昵称与邮箱，我们会把本季菌讯与投稿入口发给你。</p>
+    <label class="sr-only" for="modalName">昵称</label>
+    <input id="modalName" type="text" placeholder="你的昵称" autocomplete="nickname">
+    <label class="sr-only" for="modalMail">邮箱</label>
+    <input id="modalMail" type="email" placeholder="name@example.com" autocomplete="email">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"蘑菇78",
+  "alternateName":"Mogu78",
+  "url":"https://www.mogu78.example/",
+  "logo":"https://www.mogu78.example/logo.png",
+  "description":"蘑菇78 是聚焦菌菇种植、山野寻菇与菌菇料理的原创社区品牌。",
+  "foundingDate":"2024",
+  "sameAs":["https://www.mogu78.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"蘑菇78",
+  "url":"https://www.mogu78.example/",
+  "inLanguage":"zh-CN",
+  "description":"蘑菇78 原创菌菇社区，提供寻菇指南、家庭种植笔记与菌菇料理故事。"
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起菜单':'展开菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var sections=['about','guide','stories','season','faq'];
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  function setActive(){
+    var pos=window.scrollY+120, current='about';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos) current=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',setActive,{passive:true});
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* ---------- Filter + search ---------- */
+  var tags=Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var searchInput=document.getElementById('guideSearch');
+  var guideCards=Array.prototype.slice.call(document.querySelectorAll('#guideList .card'));
+  var emptyState=document.getElementById('emptyState');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    guideCards.forEach(function(card){
+      var tagOk=(activeTag==='all')||(card.dataset.tag===activeTag);
+      var text=(card.textContent+' '+(card.dataset.tag||'')).toLowerCase();
+      var kwOk=(kw==='')||text.indexOf(kw)>-1;
+      var ok=tagOk&&kwOk;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyState.classList.toggle('show',shown===0);
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click',function(){
+      tags.forEach(function(t){
+        t.classList.remove('active');
+        t.setAttribute('aria-selected','false');
+      });
+      tag.classList.add('active');
+      tag.setAttribute('aria-selected','true');
+      activeTag=tag.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('search',applyFilter);
+
+  /* ---------- Likes / save / share ---------- */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.act.like');
+    if(likeBtn){
+      var countEl=likeBtn.querySelector('.count');
+      var base=parseInt(countEl.textContent,10);
+      var liked=likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+      countEl.textContent=liked?base+1:base;
+      showToast(liked?'已点赞，感谢你的鼓励':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.act.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到你的菌菇清单':'已取消收藏');
+      return;
+    }
+    var shareBtn=e.target.closest('.act.share');
+    if(shareBtn){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，欢迎分享给菌友');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    var panel=item.querySelector('.faq-a');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+      panel.style.maxHeight=isOpen?(panel.scrollHeight+'px'):'0px';
+    });
+  });
+
+  /* ---------- Modal ---------- */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalConfirm=document.getElementById('modalConfirm');
+  var modalName=document.getElementById('modalName');
+
+  function openModal(title,desc){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modal.classList.add('show');
+    setTimeout(function(){modalName.focus();},60);
+  }
+  function closeModal(){modal.classList.remove('show');}
+
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    openModal('加入蘑菇78','留下你的昵称与邮箱，我们会把本季菌讯与投稿入口发给你。');
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    openModal('向蘑菇78 投稿','写下你的菌菇主题与联系方式，编辑会在三个工作日内回复。');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal||e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&modal.classList.contains('show')) closeModal();
+  });
+  modalConfirm.addEventListener('click',function(){
+    var name=modalName.value.trim();
+    if(!name){
+      showToast('请先填写昵称');
+      modalName.focus();
+      return;
+    }
+    closeModal();
+    modalName.value='';
+    showToast('已收到，感谢你加入蘑菇78');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+
+</body>
+</html>
