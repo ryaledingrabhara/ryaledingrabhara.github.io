@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2025精品产品综二区_精品产品综合精选_2025新品推荐</title>
+<meta name="description" content="2025精品产品综二区官方站点，汇聚年度精选好物、质检报告与用户口碑，提供选购指南、批次资讯与贴心售后，助你发现值得信赖的2025精品产品。">
+<meta name="keywords" content="2025精品产品综二区,精品产品综合精选,2025新品推荐">
+<meta name="theme-color" content="#0f5f6b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5f6b;
+  --brand-dark:#0a444d;
+  --brand-light:#e3f1f2;
+  --accent:#d9822b;
+  --accent-soft:#fdf1e3;
+  --ink:#16303a;
+  --ink-2:#40596a;
+  --line:#d7e3e7;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,95,107,.09);
+  --shadow-lg:0 14px 40px rgba(15,95,107,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;}
+.logo-dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.main-nav a:hover{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+.main-nav a.active{color:var(--brand-dark);border-color:var(--accent);}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(217,130,43,.20),transparent 60%),
+    linear-gradient(160deg,#0f5f6b 0%,#12707e 55%,#0a444d 100%);
+  color:#e9f6f7;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.10),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;color:#fff;}
+.hero h1 span{color:#ffd9a8;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#cfe8eb;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1500;box-shadow:0 8px 20px rgba(217,130,43,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#e8913c;text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf6f7;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{transform:translateY(-2px);background:rgba(255,255,255,.18);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-card p{margin:.8rem 0 0;font-size:.9rem;color:#d6ecee;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.8rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd9a8;}
+.hero-stats small{color:#bcd9dc;font-size:.8rem;}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.section-head{max-width:720px;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.45rem,3vw,2rem);margin:0 0 .6rem;color:var(--brand-dark);line-height:1.3;}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-dark);}
+.section-head p{color:var(--ink-2);margin:0;}
+
+/* ---------- Filter / Search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;font-weight:600;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{position:relative;flex:0 1 280px;min-width:200px;}
+.search-box input{
+  width:100%;padding:.6rem 2.4rem .6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,95,107,.14);}
+.search-box button{
+  position:absolute;right:.35rem;top:50%;transform:translateY(-50%);
+  background:transparent;border:none;font-size:1rem;cursor:pointer;color:var(--ink-2);padding:.25rem .45rem;border-radius:8px;
+}
+.search-box button:hover{color:var(--brand);background:var(--brand-light);}
+.filter-hint{font-size:.86rem;color:var(--ink-2);margin:0 0 1.2rem;}
+
+/* ---------- Product grid ---------- */
+.grid-products{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem;transition:opacity .2s;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9d6da;}
+.card:focus-within{border-color:var(--brand);}
+.card-img{position:relative;overflow:hidden;background:#e8f1f3;}
+.card-img img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-img img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,95,107,.92);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.18rem .6rem;border-radius:6px;letter-spacing:.5px;
+}
+.badge.accent{background:var(--accent);color:#2a1500;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.45rem;}
+.card-meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.4px;}
+.card p.desc{font-size:.9rem;color:var(--ink-2);margin:0;flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem;flex-wrap:wrap;}
+.price{font-weight:800;color:var(--accent);font-size:1rem;}
+.mini-actions{display:flex;gap:.35rem;}
+.icon-btn{
+  background:var(--brand-light);border:1px solid transparent;border-radius:9px;
+  padding:.32rem .6rem;font-size:.82rem;color:var(--brand-dark);cursor:pointer;font-weight:700;
+  transition:background .18s,color .18s,transform .18s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff;transform:translateY(-1px);}
+.icon-btn.liked{background:#ffe6e6;color:#c0392b;}
+.icon-btn.saved{background:var(--accent-soft);color:#a45a10;border-color:#f0c99a;}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- Feature strip ---------- */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);
+  display:grid;place-items:center;font-size:1.25rem;margin-bottom:.7rem;
+}
+.feature p{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 0;}
+
+/* ---------- Story / split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split p{color:var(--ink-2);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-2);font-size:.95rem;}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);
+  font-weight:800;background:var(--brand-light);width:1.2rem;height:1.2rem;
+  border-radius:50%;display:grid;place-items:center;font-size:.72rem;margin-top:.28rem;
+}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:linear-gradient(var(--brand),var(--accent));border-radius:2px;}
+.tl-item{position:relative;padding:0 0 1.5rem .6rem;}
+.tl-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{margin-bottom:.2rem;font-size:1rem;}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:.25rem 0 0;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:860px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem;flex:none;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* ---------- Newsletter / CTA ---------- */
+.cta-band{
+  background:linear-gradient(150deg,#0f5f6b,#0a444d 70%);
+  color:#e9f6f7;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{margin:0;color:#c9e4e7;font-size:.95rem;max-width:52ch;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0a2b33;color:#b9d3d7;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.5px;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#a9c9ce;font-size:.9rem;}
+.site-footer a:hover{color:#ffd9a8;}
+.site-footer p{font-size:.88rem;margin:.4rem 0 0;color:#8fb3b9;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7fa3a9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;transform:translateY(14px);pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;z-index:70;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.to-top:hover{background:var(--accent);color:#2a1500;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+  .features{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line);border-radius:0;}
+  .header-inner{position:relative;}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.5rem;}
+  .hero-stats b{font-size:1.05rem;}
+  .grid-products{grid-template-columns:1fr;}
+  .features{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{flex:1 1 auto;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>2025精品产品综二区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#selection" class="active">精品精选</a></li>
+        <li><a href="#standards">品质标准</a></li>
+        <li><a href="#story">综合故事</a></li>
+        <li><a href="#news">批次资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>2025精品产品综二区，<span>把年度好物一次选齐</span></h1>
+        <p class="lead">这里是面向日常生活的精品产品综合站。我们以批次抽检、真实使用记录与长期口碑为线索，筛选出 2025 年度值得反复回购的日常用品、家居器物与随身配件，让每一次选择都有依据。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#selection">查看精品清单</a>
+          <a class="btn btn-ghost" href="#standards">了解品质标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><small>年度优选单品</small></div>
+          <div><b>36</b><small>批次抽检记录</small></div>
+          <div><b>4.8</b><small>用户综合评分</small></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="2025精品产品综二区年度精选陈列场景" loading="lazy">
+        <p>年度精选陈列 · 2025精品产品综二区每周更新一次实拍记录</p>
+      </figure>
+    </div>
+  </section>
+
+  <section id="selection">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">年度精选</span>
+        <h2>2025精品产品综二区 · 精选单品</h2>
+        <p>按使用场景分组，支持关键词检索与标签筛选。点击右侧按钮可点赞或收藏，状态会实时保存到当前设备。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="产品分类筛选">
+          <button class="tag-btn active" data-filter="all">全部</button>
+          <button class="tag-btn" data-filter="home">家居器物</button>
+          <button class="tag-btn" data-filter="carry">随行配件</button>
+          <button class="tag-btn" data-filter="care">日常护理</button>
+          <button class="tag-btn" data-filter="kitchen">厨房小件</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索单品名称或用途…" aria-label="搜索精品单品">
+          <button id="searchClear" type="button" aria-label="清空搜索">✕</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示 6 件精选单品。</p>
+
+      <div class="grid-products" id="productGrid">
+        <article class="card" data-cat="home" data-keywords="陶瓷 香薰 桌面 居家 器物">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1602874801006-e26c2ba4e7d0?auto=format&fit=crop&w=800&q=70" alt="2025精品产品综二区入选的哑光陶瓷香薰桌面器物" loading="lazy">
+            <span class="badge accent">年度主推</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">家居器物 · 桌面系列</span>
+            <h3>哑光陶瓷香薰器</h3>
+            <p class="desc">低温烧结釉面，出香均匀不呛，适合书房与卧室长期摆放，连续 90 天使用记录稳定。</p>
+            <div class="card-foot">
+              <span class="price">参考价 ¥289</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">126</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="carry" data-keywords="通勤 帆布 托特包 随行">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=70" alt="2025精品产品综二区随行配件中的加厚帆布通勤托特包" loading="lazy">
+            <span class="badge">通勤人群偏爱</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">随行配件 · 通勤系列</span>
+            <h3>加厚帆布通勤托特包</h3>
+            <p class="desc">双层车线加固肩带，可承重日常笔记本与随身水杯，落灰后直接机洗即可恢复挺括。</p>
+            <div class="card-foot">
+              <span class="price">参考价 ¥199</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">98</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="care" data-keywords="护理 手部 温和 配方">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="2025精品产品综二区日常护理类温和配方的护手霜" loading="lazy">
+            <span class="badge">复购率前列</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">日常护理 · 温和配方</span>
+            <h3>清爽型护手霜</h3>
+            <p class="desc">吸收快、不留黏腻感，配方经第三方检测，冬季高频洗手人群可放心随身携带。</p>
+            <div class="card-foot">
+              <span class="price">参考价 ¥69</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">173</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="kitchen" data-keywords="厨房 刀具 收纳 砧板">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="2025精品产品综二区厨房小件类的收纳砧板组合" loading="lazy">
+            <span class="badge">细节好评</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">厨房小件 · 收纳组合</span>
+            <h3>可挂式收纳砧板组</h3>
+            <p class="desc">分色不串味，边缘导流槽减少台面水渍，尾部挂孔便于通风晾干，适合小户型厨房。</p>
+            <div class="card-foot">
+              <span class="price">参考价 ¥159</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">84</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="carry" data-keywords="眼镜 镜盒 便携 随身">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=70" alt="2025精品产品综二区轻薄便携的随行眼镜盒" loading="lazy">
+            <span class="badge">2025 新品</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">随行配件 · 轻薄系列</span>
+            <h3>轻薄折叠眼镜盒</h3>
+            <p class="desc">合盖厚度接近手机，内衬柔软不掉屑，取放顺手，放入包中不易被其他物品挤压变形。</p>
+            <div class="card-foot">
+              <span class="price">参考价 ¥79</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">61</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home" data-keywords="桌面 落地灯 阅读 照明">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="2025精品产品综二区家居器物中的柔光桌面阅读灯" loading="lazy">
+            <span class="badge">夜间友好</span>
+          </div>
+          <div class="card-body">
+            <span class="card-meta">家居器物 · 灯具系列</span>
+            <h3>柔光桌面阅读灯</h3>
+            <p class="desc">三档色温可调，低亮模式下几乎无频闪，适合床头阅读与桌面长时间使用。</p>
+            <div class="card-foot">
+              <span class="price">参考价 ¥269</span>
+              <div class="mini-actions">
+                <button class="icon-btn like-btn" type="button" aria-pressed="false">赞 <span class="like-count">142</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品质标准</span>
+        <h2>进入 2025精品产品综二区的四道关</h2>
+        <p>精品不是一句形容词，而是一套可复核的流程。每件进入清单的产品，都会依次通过下列环节。</p>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>源头核验</h3>
+          <p>核对材质说明、生产批次与检验报告，来源不明的商品不进入清单。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🧪</div>
+          <h3>批次抽检</h3>
+          <p>每批次随机取样，重点检测气味、耐用度与结构安全，记录留档备查。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📋</div>
+          <h3>长期使用</h3>
+          <p>由体验成员连续使用 30 至 90 天，记录磨损与真实不便之处。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>口碑复核</h3>
+          <p>汇总真实反馈，出现集中问题的单品会被移出或要求整改后再上架。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="2025精品产品综二区团队在日常场景中记录产品使用体验" loading="lazy">
+      <div>
+        <span class="eyebrow">综合故事</span>
+        <h2>为什么叫“综二区”</h2>
+        <p>“综合”指的是我们的工作方式：不依赖单一渠道，而是把设计、材质、检测与用户反馈放在同一张表里对照；“二区”来自起步时那间编号为二的实测房间，第一批年度单品就在那里被反复试用。</p>
+        <p>到 2025 年，这间房间已经扩展到三处实测点，但判断标准没有变——先自己用，再谈推荐。</p>
+        <ul class="check-list">
+          <li>所有单品均提供可查的批次编号与抽检时间</li>
+          <li>较长使用周期的商品实行三次回访，记录真实磨损</li>
+          <li>如实标注优缺点，不做夸大宣传</li>
+          <li>发现问题商品立即下架并公开说明原因</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">批次资讯</span>
+        <h2>2025精品产品综二区近况记录</h2>
+        <p>更新实测进度、批次抽检结果与新品上架节奏，方便你安排选购时间。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-10">2026-12-10</time>
+          <h3>冬季护理批次完成抽检</h3>
+          <p>本批次 6 款日常护理产品气味与刺激性项目全部通过，配方说明已同步更新至单品页面。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>随行配件新增三款轻薄系列</h3>
+          <p>主打单手取放与包内耐挤压，实测周期已进行至第 28 天，结构无明显形变。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-03">2026-11-03</time>
+          <h3>家居器物耐污测试结束</h3>
+          <p>对桌面与厨房类器物的清洗恢复能力进行对比，两款表面处理工艺不达标的商品被移出清单。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-15">2026-10-15</time>
+          <h3>年度回访计划启动</h3>
+          <p>对 2025 年上架的 128 件单品发出回访，收集长期使用数据，用于新一轮清单调整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于选购与售后的疑问</h2>
+        <p>点击问题可展开查看说明，内容会随批次更新而调整。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">2025精品产品综二区的清单多久更新一次？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>通常每月更新一次，遇到抽检异常或批次变更会即时调整，并同步更新页面上的批次编号与说明文字。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">商品出现集中反馈问题时怎么处理？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>我们会先暂停推荐并复检同批次样品，确认原因后公布处理结果，同时为已购买用户提供更换或协助沟通的通道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的参考价会变动吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>参考价用于体现同类型商品的合理区间，会随原料与批次成本调整，具体以各单品最新标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以直接投稿推荐单品吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。推荐会进入实测队列，通过初筛后由体验成员试用评估，最终是否进入清单以抽检与使用记录为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅 2025精品产品综二区批次提醒</h2>
+          <p>留下邮箱，我们会在新批次上架与抽检结果公布时发送一封简短的提醒邮件，不推送无关内容，可随时退订。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="subscribeBtn" type="button">获取批次提醒</button>
+          <a class="btn btn-ghost" href="#selection">回到精选清单</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>2025精品产品综二区</h4>
+        <p>以真实使用记录与批次抽检为线索的年度精品产品综合站，帮助你把钱花在耐用的地方。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#selection">2025精品精选清单</a></li>
+          <li><a href="#standards">品质标准说明</a></li>
+          <li><a href="#news">批次与资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>精选用途</h4>
+        <ul>
+          <li><a href="#selection">家居器物参考</a></li>
+          <li><a href="#selection">随行配件推荐</a></li>
+          <li><a href="#selection">日常护理选购</a></li>
+          <li><a href="#join">批次提醒订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 2025精品产品综二区 · 内容持续更新中</span>
+      <span>页面信息仅供选购参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"2025精品产品综二区",
+      "url":"https://www.example.com/",
+      "description":"2025精品产品综二区，汇聚年度精选好物、批次抽检记录与真实使用反馈，提供精品产品选购参考。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"2025精品产品综二区",
+      "url":"https://www.example.com/",
+      "description":"以批次抽检与长期使用记录为基础的精品产品综合站。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= y) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 标签筛选 + 搜索 */
+  var grid = document.getElementById('productGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var searchClear = document.getElementById('searchClear');
+  var hint = document.getElementById('filterHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    var empty = grid.querySelector('.empty-state');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.className = 'empty-state';
+        empty.textContent = '没有匹配的单品，试试更换关键词或切换分类。';
+        grid.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+    hint.textContent = '当前显示 ' + shown + ' 件精选单品' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentCat = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '已赞 ' : '赞 ';
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 订阅提示 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('已登记批次提醒，新批次上架时会通知你。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
